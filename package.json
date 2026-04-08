@@ -1,0 +1,26 @@
+{
+  "name": "burobyrtest",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "server": "set PORT=4000 && node .output/server/index.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/image": "^2.0.0",
+    "imask": "^7.6.1",
+    "nuxt": "^4.4.2",
+    "nuxt-swiper": "^2.0.1",
+    "vue": "^3.5.31",
+    "vue-imask": "^7.6.1",
+    "vue-router": "^5.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "sass": "^1.99.0"
+  }
+}

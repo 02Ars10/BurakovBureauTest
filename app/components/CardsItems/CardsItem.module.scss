@@ -1,0 +1,41 @@
+.cards-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(4, 1fr);
+
+    @media (max-width: 1200px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 900px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 560px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cards-modal {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.button-modal {
+    border-radius: 15px;
+    padding: 1rem;
+    background: yellow;
+}
+
+.message {
+    font-size: 1rem;
+    &--success {
+        color: #2ecc71;
+    }
+
+    &--error {
+        color: #e74c3c;
+    }
+}

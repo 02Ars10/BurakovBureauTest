@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    border: none;
+    padding: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+a,
+a:link,
+a:visited {
+    -webkit-text-decoration: none;
+    text-decoration: none;
+}
+
+a:hover {
+    -webkit-text-decoration: none;
+    text-decoration: none;
+}
+
+aside,
+nav,
+footer,
+header,
+section,
+main {
+    display: block;
+}
+
+h1, h2, h3 {
+    margin: 20px 0;
+    line-height: 2rem;
+}
+
+ul,
+ul li {
+    list-style: none;
+}
+
+img {
+    vertical-align: top;
+}
+
+img,
+svg {
+    height: auto;
+    max-width: 100%;
+}
+
+svg {
+    width: 100%;
+}
+
+address {
+    font-style: normal;
+}
+
+input,
+textarea,
+button,
+select {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+input::-ms-clear {
+    display: none;
+}
+
+button,
+input[type="submit"] {
+    display: inline-block;
+    box-shadow: none;
+    background: none;
+    background-color: rgba(0, 0, 0, 0);
+    cursor: pointer;
+}
+
+input:focus,
+input:active,
+button:focus,
+button:active {
+    outline: none;
+}
+
+button::-moz-focus-inner {
+    border: 0;
+    padding: 0;
+}
+
+label {
+    cursor: pointer;
+}
+
+legend {
+    display: block;
+}
+
+html {
+    width: 100%;
+}
+
+body {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 110%;
+    background-color: #fff;
+    color: #000;
+}
